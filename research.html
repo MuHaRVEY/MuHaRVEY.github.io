@@ -3,163 +3,97 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Research interests, projects, and experiences of Useok Kang, an M.S. student at POSTECH.">
+    <meta name="description" content="Research interests, collaborative work, internships, and team projects by Useok Kang.">
+    <meta property="og:title" content="Interests &amp; Experience | Useok Kang">
+    <meta property="og:description" content="Research interests, collaborative work, internships, and team projects by Useok Kang.">
+    <meta property="og:type" content="website">
     <title>Interests &amp; Experience | Useok Kang</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="research">
     <a class="skip-link" href="#main">Skip to content</a>
-
     <header class="site-header">
-        <div class="container nav-inner">
-            <a class="wordmark" href="index.html" aria-label="Useok Kang home">Useok Kang</a>
-            <nav class="nav-links" aria-label="Primary navigation">
+        <div class="container header-row">
+            <a class="wordmark" href="index.html" aria-label="Useok Kang home">
+                Useok Kang
+            </a>
+            <nav aria-label="Primary navigation">
                 <a href="index.html">About</a>
                 <a href="research.html" aria-current="page">Interests &amp; Experience</a>
-                <a href="academic.html">CV</a>
                 <a href="publications.html">Publications</a>
+                <a href="academic.html">CV</a>
             </nav>
         </div>
     </header>
-
-    <main id="main" class="container page-main">
-        <header class="page-intro">
-            <p class="eyebrow">Interests &amp; Experience</p>
-            <h1>Exploring where generative AI can create meaningful impact.</h1>
-            <p>
-                I have not fixed my research direction to a single topic yet. I am currently learning
-                across generative models, Medical AI, and explainable AI while building on the projects
-                and research experiences that brought me to graduate school.
-            </p>
-        </header>
-
-        <section class="section">
-            <div class="section-heading">
-                <p class="section-index">01</p>
-                <h2>Current interests</h2>
-            </div>
-            <div class="section-content exploration-list">
+    <main class="container inner" id="main">
+        <h1>Interests &amp; experience</h1>
+        <section class="spread">
+            <h2>Research interests</h2>
+            <div class="entries">
                 <article>
-                    <p class="card-index">01</p>
-                    <h3>Diffusion &amp; Flow Matching</h3>
-                    <p>
-                        I am interested in the principles behind modern generative models and in how
-                        diffusion and flow-based methods can represent complex data.
-                    </p>
+                    <h3>Neural operators</h3>
+                    <p>How well can a model predict fluid flow when the shape of a channel changes?</p>
                 </article>
                 <article>
-                    <p class="card-index">02</p>
-                    <h3>Clinically Grounded Medical AI</h3>
-                    <p>
-                        I want to explore AI systems that reflect meaningful clinical conditions and
-                        can be evaluated beyond visual or numerical performance alone.
-                    </p>
+                    <h3>Generative models</h3>
+                    <p>I’m exploring diffusion and flow matching for medical images. I’m curious about how an image might change under different clinical conditions.</p>
                 </article>
                 <article>
-                    <p class="card-index">03</p>
                     <h3>Explainable AI</h3>
-                    <p>
-                        I am interested in approaches that help people understand why a model produced
-                        an output and what assumptions shaped its behavior.
-                    </p>
+                    <p>What evidence would help someone decide whether to trust a model’s prediction?</p>
                 </article>
             </div>
         </section>
 
-        <section class="section">
-            <div class="section-heading">
-                <p class="section-index">02</p>
-                <h2>Projects I have built</h2>
+        <section class="spread">
+            <h2>Research experience</h2>
+            <div class="entries">
+                <article id="mechanician">
+                    <p class="meta">2026 – Present &nbsp; / &nbsp; DGIST &amp; POSTECH</p>
+                    <h3>AI Mechanician</h3>
+                    <p>I help design and develop the project’s AI framework. Our team studies how fluids, heat, and matter move through porous structures, and how to check predictions against physical laws.</p>
+                    <a class="source" href="https://www.asiaresearchnews.com/content/dgist-selected-ministry-science-and-ict%E2%80%99s-next-generation-ai-project-krw-5-billion" target="_blank" rel="noreferrer">Project announcement</a>
+                </article>
+                <article>
+                    <p class="meta">Jul – Sep 2025 &nbsp; / &nbsp; KAIST</p>
+                    <h3>Research internship in sleep modeling</h3>
+                    <p>I prepared rodent sleep recordings and Fitbit data for an existing drift diffusion model, then visualized its predictions to study how the model behaved.</p>
+                </article>
             </div>
-            <div class="section-content project-cards">
-                <article class="project-card">
-                    <div class="project-topline">
-                        <p class="year">2024</p>
-                        <p class="award">ICCAS Silver · EKC Outstanding Poster</p>
-                    </div>
-                    <h3>Alzheimer’s Prevention Mobile Game</h3>
-                    <p>
-                        Worked with my team to build a diary- and quiz-based mobile game intended to support
-                        cognitive activity and self-reflection. The project received a Silver Award at ICCAS 2024
-                        and was later presented at the University of Warwick during EKC 2024, receiving an
-                        Outstanding Poster Award in the Life Science and Health section.
-                    </p>
-                    <ul class="tag-list" aria-label="Project areas">
-                        <li>Android</li>
-                        <li>Mobile health</li>
-                        <li>Human-centered AI</li>
-                        <li>English presentation</li>
-                    </ul>
-                </article>
+        </section>
 
-                <article class="project-card">
-                    <div class="project-topline">
-                        <p class="year">2024</p>
-                        <p class="award">CEDC Gold Award</p>
+        <section class="spread">
+            <h2>Team projects</h2>
+            <div class="entries">
+                <article>
+                    <p class="meta">2024 &nbsp; / &nbsp; ICCAS &amp; EKC</p>
+                    <h3>A memory game built from personal diaries</h3>
+                    <p>Our team built an Android game that turns a player’s diary entries into quizzes. We designed it to encourage recall and self-reflection as part of an Alzheimer’s prevention project.</p>
+                    <p>The game received a Silver Award at ICCAS. We presented it at EKC 2024 at Warwick, where it won an Outstanding Poster Award in Life Science and Health.</p>
+                    <div class="project-photos">
+                        <img src="images/warwick_fixed.jpg" width="6720" height="4480" alt="Useok at EKC 2024, University of Warwick" loading="lazy">
+                        <img src="images/EKC.jpg" width="480" height="640" alt="Useok with the team’s Alzheimer’s prevention game poster" loading="lazy">
                     </div>
-                    <h3>Stroke Rehabilitation and Prevention through Hamburger Game</h3>
-                    <p>
-                        Led the development of a two-stage rehabilitation game at CEDC 2024. Players used
-                        speech recognition to select ingredients and an EMG sensor to complete a physical
-                        interaction task. The project received the Gold Award at Kunsan National University.
-                    </p>
-                    <ul class="tag-list" aria-label="Project technologies">
-                        <li>Unity</li>
-                        <li>Speech-to-text</li>
-                        <li>EMG sensor</li>
-                        <li>Arduino</li>
-                    </ul>
+                    <a class="source" href="https://www.seoulilbo.com/news/articleView.html?idxno=693639" target="_blank" rel="noreferrer">ICCAS &amp; EKC 2024 coverage (Korean)</a>
                 </article>
-
-                <article class="project-card">
-                    <div class="project-topline">
-                        <p class="year">2024</p>
-                        <p class="award">K-CAMT Hackathon</p>
-                    </div>
+                <article>
+                    <p class="meta">2024 &nbsp; / &nbsp; CEDC</p>
+                    <h3>A hamburger game for stroke rehabilitation</h3>
+                    <p>I led a team building a two-stage game in Unity. Players named ingredients aloud, then used muscle activity measured by an EMG sensor connected to an Arduino to complete the burger. The project won a Gold Award at Kunsan National University.</p>
+                    <a class="source" href="https://ire-asia.org/ire/cedc/index.php/cedc2024/" target="_blank" rel="noreferrer">CEDC 2024</a>
+                </article>
+                <article>
+                    <p class="meta">2024 &nbsp; / &nbsp; K-CAMT</p>
                     <h3>Net-Zero Carbon and Energy Hackathon</h3>
-                    <p>
-                        Participated in the K-CAMT 2024 hackathon at Chiang Mai University, Thailand.
-                        Our team developed and presented a prototype idea related to carbon neutrality,
-                        gaining experience in rapid collaboration and English project presentation.
-                    </p>
-                    <ul class="tag-list" aria-label="Activity areas">
-                        <li>Hackathon</li>
-                        <li>Carbon neutrality</li>
-                        <li>Team prototyping</li>
-                        <li>Global experience</li>
-                    </ul>
-                </article>
-            </div>
-        </section>
-
-        <section class="section">
-            <div class="section-heading">
-                <p class="section-index">03</p>
-                <h2>Research experience</h2>
-            </div>
-            <div class="section-content experience-list">
-                <article class="experience-row">
-                    <div class="experience-meta">
-                        <p class="year">Jul — Sep 2025</p>
-                        <p class="award">Research Intern</p>
-                    </div>
-                    <div>
-                        <h3>KAIST</h3>
-                        <p>
-                            Studied an existing Drift Diffusion Model pipeline for sleep prediction,
-                            prepared rodent sleep and Fitbit data for model input, and visualized model outputs.
-                            This experience introduced me to research workflows and data-driven modeling.
-                        </p>
-                    </div>
+                    <p>At Chiang Mai University in Thailand, my team developed a prototype idea for tracking carbon emissions. We presented our proposal in English.</p>
                 </article>
             </div>
         </section>
     </main>
-
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>© 2026 Useok Kang</p>
-            <p><a href="https://github.com/MuHaRVEY" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/useokkang0123" target="_blank" rel="noreferrer">LinkedIn</a></p>
+    <footer>
+        <div class="container footer-row">
+            <span>© 2026 Useok Kang</span>
+            <a href="mailto:uskang@postech.ac.kr">uskang@postech.ac.kr</a>
         </div>
     </footer>
 </body>
