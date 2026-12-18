@@ -3,142 +3,144 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Curriculum vitae of Useok Kang, an M.S. student at POSTECH.">
-    <title>Curriculum Vitae | Useok Kang</title>
+    <meta name="description" content="Education, research experience, projects, awards, and service of Useok Kang.">
+    <meta property="og:title" content="Curriculum vitae | Useok Kang">
+    <meta property="og:description" content="Education, research experience, projects, awards, and service of Useok Kang.">
+    <meta property="og:type" content="website">
+    <title>Curriculum vitae | Useok Kang</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/print.js" defer></script>
 </head>
-<body>
+<body class="academic">
     <a class="skip-link" href="#main">Skip to content</a>
-
     <header class="site-header">
-        <div class="container nav-inner">
-            <a class="wordmark" href="index.html" aria-label="Useok Kang home">Useok Kang</a>
-            <nav class="nav-links" aria-label="Primary navigation">
+        <div class="container header-row">
+            <a class="wordmark" href="index.html" aria-label="Useok Kang home">
+                Useok Kang
+            </a>
+            <nav aria-label="Primary navigation">
                 <a href="index.html">About</a>
                 <a href="research.html">Interests &amp; Experience</a>
-                <a href="academic.html" aria-current="page">CV</a>
                 <a href="publications.html">Publications</a>
+                <a href="academic.html" aria-current="page">CV</a>
             </nav>
         </div>
     </header>
-
-    <main id="main" class="container page-main cv-page">
-        <header class="page-intro cv-intro">
-            <div>
-                <p class="eyebrow">Curriculum vitae</p>
-                <h1>Useok Kang</h1>
-                <p>M.S. Student in Computer Science and Engineering at POSTECH</p>
-                <p class="affiliation compact">
-                    <a href="https://medicalai.postech.ac.kr/home" target="_blank" rel="noreferrer">Medical AI Lab</a>
-                    <span aria-hidden="true">·</span>
-                    Advisor:
-                    <a href="https://scholar.google.com/citations?user=PHLTD4sAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Prof. Sang Hyun Park</a>
-                </p>
-            </div>
-            <div class="cv-links">
-                <a href="https://github.com/MuHaRVEY" target="_blank" rel="noreferrer">GitHub ↗</a>
-                <a href="https://www.linkedin.com/in/useokkang0123" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            </div>
-        </header>
-
-        <section class="cv-section">
+    <main class="container inner" id="main">
+        <div class="cv-top">
+            <h1>Curriculum vitae</h1>
+            <button class="print" type="button" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></svg>
+                Print / Save PDF
+            </button>
+        </div>
+        <p class="byline">Useok Kang &nbsp; · &nbsp; <a href="mailto:uskang@postech.ac.kr">uskang@postech.ac.kr</a></p>
+        <section class="spread">
             <h2>Education</h2>
-            <div class="cv-entries">
-                <article class="cv-entry">
-                    <div class="cv-date">Sep 2026 — Present</div>
+            <div class="entries">
+                <article>
+                    <div class="date">Sep 2026 – Present</div>
                     <div>
-                        <h3>Pohang University of Science and Technology (POSTECH)</h3>
-                        <p>M.S. in Computer Science and Engineering</p>
-                        <p class="muted"><a href="https://medicalai.postech.ac.kr/home" target="_blank" rel="noreferrer">Medical AI Lab</a> · Advisor: <a href="https://scholar.google.com/citations?user=PHLTD4sAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Prof. Sang Hyun Park</a></p>
+                        <h3><a href="https://www.postech.ac.kr/kor/index.do">Pohang University of Science and Technology (POSTECH)</a></h3>
+                        <p>M.S. student in <a href="https://cse.postech.ac.kr/csepostech/index.do">Computer Science and Engineering</a></p>
+                        <p><a href="https://medicalai.postech.ac.kr/home">Medical AI Lab</a> · Advisor: <a href="https://scholar.google.com/citations?user=PHLTD4sAAAAJ&amp;hl=en">Prof. Sang Hyun Park</a></p>
                     </div>
                 </article>
-                <article class="cv-entry">
-                    <div class="cv-date">Feb 2026</div>
+                <article>
+                    <div class="date">Feb 2026</div>
                     <div>
                         <h3>Chungbuk National University</h3>
-                        <p>B.S. in Computer Engineering · GPA 4.32 / 4.5</p>
+                        <p>B.S. in Computer Engineering · GPA&nbsp;4.32&nbsp;/&nbsp;4.5</p>
                     </div>
                 </article>
-                <article class="cv-entry">
-                    <div class="cv-date">Sep 2025 — Jan 2026</div>
+                <article>
+                    <div class="date">Sep 2025 – Jan 2026</div>
                     <div>
-                        <h3>University of Wolverhampton, United Kingdom</h3>
-                        <p>Exchange Student</p>
+                        <h3>University of Wolverhampton</h3>
+                        <p>Exchange student · United Kingdom</p>
                     </div>
                 </article>
             </div>
         </section>
-
-        <section class="cv-section">
-            <h2>Research interests</h2>
-            <div class="skills-list">
-                <div><h3>Generative Models</h3><p>Diffusion models and flow matching</p></div>
-                <div><h3>Medical AI</h3><p>Clinically grounded AI systems and medical image generation</p></div>
-                <div><h3>Explainable AI</h3><p>Interpretable model behavior and outputs</p></div>
-            </div>
-        </section>
-
-        <section class="cv-section">
-            <h2>Research experience</h2>
-            <div class="cv-entries">
-                <article class="cv-entry">
-                    <div class="cv-date">Jul — Sep 2025</div>
+        <section class="spread">
+            <h2>Research</h2>
+            <div class="entries">
+                <article>
+                    <div class="date">2026 – Present</div>
                     <div>
-                        <h3>Research Intern, KAIST</h3>
+                        <h3><a href="research.html#mechanician">AI Mechanician</a> · DGIST &amp; POSTECH</h3>
+                        <p>Contributing to the design and development of the AI framework for modeling physical processes in porous structures.</p>
+                    </div>
+                </article>
+                <article>
+                    <div class="date">Jul – Sep 2025</div>
+                    <div>
+                        <h3>Research intern · KAIST</h3>
                         <p>Computational Cognitive Neuroscience of Brains and AI Systems Under Uncertainty Lab</p>
-                        <ul>
-                            <li>Studied an existing Drift Diffusion Model pipeline for sleep prediction.</li>
-                            <li>Prepared rodent sleep and Fitbit data for model input.</li>
-                            <li>Visualized model outputs for analysis.</li>
-                        </ul>
+                        <p>Prepared sleep and Fitbit data and visualized the output of a drift diffusion model.</p>
                     </div>
                 </article>
             </div>
         </section>
-
-        <section class="cv-section">
-            <h2>Projects &amp; awards</h2>
-            <div class="cv-entries">
-                <article class="cv-entry">
-                    <div class="cv-date">2024</div>
+        <section class="spread">
+            <h2>Awards</h2>
+            <div class="entries">
+                <article>
+                    <div class="date">Dec 2024</div>
                     <div>
-                        <h3>Alzheimer’s Prevention Mobile Game</h3>
-                        <p>Silver Award, ICCAS 2024 · Outstanding Poster Award, EKC 2024</p>
-                        <p class="muted">Presented at the University of Warwick, United Kingdom.</p>
+                        <h3><a href="https://ire-asia.org/ire/cedc/index.php/cedc2024/">Gold Award · CEDC</a></h3>
+                        <p>Stroke Rehabilitation and Prevention through Hamburger Game</p>
                     </div>
                 </article>
-                <article class="cv-entry">
-                    <div class="cv-date">2024</div>
+                <article>
+                    <div class="date">Aug 2024</div>
                     <div>
-                        <h3>Stroke Rehabilitation and Prevention through Hamburger Game</h3>
-                        <p>Gold Award, CEDC 2024</p>
-                        <p class="muted">Speech-to-text and EMG-based rehabilitation interaction.</p>
+                        <h3><a href="https://www.seoulilbo.com/news/articleView.html?idxno=693639">Outstanding Poster Award · EKC</a></h3>
+                        <p>Life Science and Health · University of Warwick</p>
+                        <p>Alzheimer’s Prevention Mobile Game App using AI and Self-Reflection</p>
                     </div>
                 </article>
-                <article class="cv-entry">
-                    <div class="cv-date">2024</div>
+                <article>
+                    <div class="date">Aug 2024</div>
+                    <div>
+                        <h3>Silver Award · ICCAS</h3>
+                        <p>Alzheimer’s Prevention Mobile Game App using AI and Self-Reflection</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="spread">
+            <h2>Activities &amp; service</h2>
+            <div class="entries">
+                <article>
+                    <div class="date">Dec 2024</div>
                     <div>
                         <h3>K-CAMT Net-Zero Carbon and Energy Hackathon</h3>
-                        <p>Participant · Chiang Mai University, Thailand</p>
+                        <p>Team presentation · Chiang Mai University, Thailand</p>
+                    </div>
+                </article>
+                <article>
+                    <div class="date">Jul – Aug 2024</div>
+                    <div>
+                        <h3>Volunteer mentor · EKC Science School</h3>
+                        <p>Helped British Korean students build Bluetooth speakers at the University of Warwick.</p>
                     </div>
                 </article>
             </div>
         </section>
-
-        <section class="cv-section">
+        <section class="spread">
             <h2>Skills</h2>
-            <div class="skills-list">
-                <div><h3>Programming</h3><p>Python, PyTorch, C/C++, Kotlin</p></div>
-                <div><h3>Development</h3><p>Unity, Android, Arduino, Git, Docker</p></div>
-                <div><h3>Languages</h3><p>Korean (native), English (working proficiency)</p></div>
-            </div>
+            <dl class="skills">
+                <dt>Programming</dt><dd>Python, PyTorch, C/C++, Kotlin</dd>
+                <dt>Development</dt><dd>Unity, Android, Arduino, Git, Docker</dd>
+                <dt>Languages</dt><dd>Korean (native), English (working proficiency)</dd>
+            </dl>
         </section>
     </main>
-
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>© 2026 Useok Kang</p>
-            <p>Last updated August 2026</p>
+    <footer>
+        <div class="container footer-row">
+            <span>© 2026 Useok Kang</span>
+            <a href="mailto:uskang@postech.ac.kr">uskang@postech.ac.kr</a>
         </div>
     </footer>
 </body>
