@@ -144,6 +144,85 @@ figcaption {
 .source { display: inline-block; margin-top: .65rem; font-size: .93rem; }
 .project-photos { margin: 1.25rem 0 .35rem; display: grid; grid-template-columns: 2fr 1fr; gap: .9rem; max-width: 32rem; }
 .project-photos img { width: 100%; height: auto; border-radius: .35rem; }
+.project-docs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    margin-top: .85rem;
+    align-items: start;
+}
+.project-docs :is(button, a, summary) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink);
+    border: 1px solid #6e8380;
+    border-radius: .2rem;
+    padding: .35rem .7rem;
+    min-height: 2rem;
+    cursor: pointer;
+    text-decoration: none;
+    font: 500 .875rem/1.25 var(--sans);
+}
+.project-docs :is(button, a, summary):is(:hover, :focus-visible),
+.project-docs details[open] summary,
+.doc-viewer button:hover, .doc-zoom[aria-pressed="true"] {
+    background: var(--hint);
+    border-color: var(--teal);
+    color: var(--teal);
+}
+.project-docs summary::-webkit-details-marker { display: none; }
+.project-docs details[open] { flex-basis: 100%; }
+.project-docs figure { margin-top: .7rem; max-width: 33rem; }
+.project-docs img, .doc-page img {
+    display: block;
+    width: 100%;
+    height: auto;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+}
+.project-docs figcaption, .doc-viewer figcaption {
+    margin: .55rem auto 0;
+    max-width: 60ch;
+    text-align: center;
+    color: var(--muted);
+    font: .875rem/1.45 var(--sans);
+}
+.academic .entries article > div { min-width: 0; }
+
+html:has(.doc-viewer[open]) { overflow: hidden; }
+.doc-viewer {
+    color: var(--ink);
+    background: var(--paper);
+    width: min(94vw, 55rem);
+    max-width: none;
+    max-height: 94vh;
+    max-height: 94dvh;
+    padding: 0;
+    border: none;
+    border-radius: .5rem;
+}
+.doc-viewer[open] { display: flex; flex-direction: column; }
+.doc-viewer::backdrop { background: rgb(7 21 22 / 72%); }
+.doc-viewer header {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .6rem .75rem .6rem 1rem;
+    border-bottom: 1px solid var(--rule);
+}
+.doc-viewer h2 { margin-right: auto; font: 600 1rem/1.35 var(--sans); letter-spacing: -.01em; }
+.doc-viewer button { border-radius: .25rem; flex: none; min-width: 2.4rem; min-height: 2.4rem; }
+.doc-zoom { padding-inline: .55rem; font-size: .9rem; color: var(--teal); }
+.doc-close { font: 400 1.75rem/1 var(--sans); }
+.doc-page { overflow: auto; overscroll-behavior: contain; padding: .85rem; }
+.doc-page:focus-visible { outline-offset: -3px; }
+.doc-page img { object-fit: contain; max-height: 70vh; max-height: 70dvh; }
+.doc-page.is-zoomed img { width: max(100%, min(165%, 58rem)); max-height: none; }
+@media (pointer: coarse) {
+    .project-docs :is(button, a, summary), .doc-viewer button { min-height: 2.75rem; min-width: 2.75rem; }
+}
 .cv-top { justify-content: space-between; gap: .9rem; flex-wrap: wrap; }
 .print { padding: .5rem .8rem; border: 1px solid var(--rule); border-radius: .35rem; }
 .byline { color: var(--muted); margin-top: .75rem; }
@@ -192,7 +271,8 @@ figcaption {
 @media print {
     @page { margin: 14mm; }
     body { display: block; background: white; font-size: 10pt; line-height: 1.38; color: black; }
-    .site-header, .print, footer, .skip-link { display: none; }
+    .site-header, .print, footer, .skip-link, .project-docs, .doc-viewer[open], .doc-viewer::backdrop { display: none; }
+    html:has(.doc-viewer[open]) { overflow: visible; }
     .container { width: 100%; padding: 0; }
     a { text-decoration: none; color: inherit; }
     .cv-top h1 { font-size: 20pt; }
